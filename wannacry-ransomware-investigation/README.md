@@ -3,7 +3,7 @@
 > Bare-metal Windows lab incident, evidence preservation and initial forensic findings
 
 [![Platform](https://img.shields.io/badge/Platform-Windows_11-blue)]()
-[![Tool](https://img.shields.io/badge/Tool-FTK_Imager-orange)]()
+[![Tool](https://img.shields.io/badge/Tool-PALADIN_9.4.2-orange)]()
 [![Status](https://img.shields.io/badge/Case-Lab_report-green)]()
 
 ---
@@ -37,6 +37,8 @@ This lab report documents a reported WannaCry incident on a Dell Latitude 7390 2
 | Time zone | GMT, as recorded in the report |
 | Status | Lab observations documented, follow-up analysis outstanding |
 | Scope | One laptop and the recorded acquisition artifacts |
+| Disk acquisition | PALADIN 9.4.2 (64-bit), as confirmed by the examiner |
+| Memory capture | Belkasoft RAM Capturer |
 
 ## Objectives
 
@@ -63,7 +65,7 @@ The report describes a disconnected system. Network isolation and protection set
 
 ### Phase 1: Baseline and acquisition
 
-The examiner reports acquiring a pre-incident disk image with Exterro FTK Imager 8.2.0.33 SP1 on 17 November. The verification dialog shows matching MD5 and SHA1 values for the image. The screenshot is retained as [acquisition evidence](evidence/02-ftk-acquisition.png). The original disk image was not included in the supplied material.
+The examiner identifies PALADIN 9.4.2 (64-bit) as the tool used to acquire the pre-incident disk image on 17 November. The retained [verification screenshot](evidence/02-ftk-acquisition.png) shows FTK Imager 8.2.0.33 SP1 with matching MD5 and SHA1 values. It documents verification in FTK; the PALADIN acquisition log was not supplied. The original disk image was not included in the supplied material.
 
 ### Phase 2: Incident observations
 
@@ -71,7 +73,7 @@ The examiner reports execution at 01:50 on 18 November and visible ransom sympto
 
 ### Phase 3: Volatile memory
 
-Magnet RAM Capturer was reportedly run from USB during the incident. Capture finished after the visible encryption activity. Whether usable key material remained in memory is unknown. The [hash calculator](evidence/04-memory-hashes.png) and [PowerShell output](evidence/05-powershell-hashes.png) document selected hash calculations.
+Belkasoft RAM Capturer was used to capture volatile memory. The examiner reports running it from USB during the incident. Capture finished after the visible encryption activity. Whether usable key material remained in memory is unknown. The [hash calculator](evidence/04-memory-hashes.png) and [PowerShell output](evidence/05-powershell-hashes.png) document selected hash calculations.
 
 ### Phase 4: Examination priorities
 
@@ -138,8 +140,9 @@ The recorded visual symptoms are consistent with WannaCry. The acquisition recor
 
 ## Tools and References
 
-- Exterro FTK Imager 8.2.0.33 SP1
-- Magnet RAM Capturer
+- PALADIN 9.4.2 (64-bit) — disk acquisition
+- Belkasoft RAM Capturer — volatile memory capture
+- Exterro FTK Imager 8.2.0.33 SP1 — verification screenshot
 - Hash Calculator & Verifier
 - Windows PowerShell
 - [Microsoft Get-FileHash documentation](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-filehash?view=powershell-5.1)
