@@ -18,6 +18,7 @@ This repository documents disk, USB, browser, file recovery, and memory forensic
 
 | Investigation | What it covers | Status | Repository |
 |--------------|----------------|--------|------------|
+| **WannaCry Ransomware Forensic Investigation** | Bare-metal lab observations, acquisition hashes and initial incident findings | Lab report | [WannaCry Investigation](wannacry-ransomware-investigation) |
 | **NTFS Host-Based USB Forensics** | USB device activity reconstruction from an E01 image using KAPE, Registry Explorer, and Eric Zimmerman tools | ✅ Complete | [NTFS Host-Based USB Forensics](/usb-forensics/nfts-host-based-usb-forensics) |
 | **USB Data Exfiltration Investigation** | FAT32 E01 image examined with Autopsy and Sleuth Kit to trace USB-based data exfiltration | ✅ Complete | [USB Data Exfiltration Investigation](usb-forensics/usb-data-exfiltration-investigation) |
 | **Windows Event Logs & Registry Correlation** | Correlating event logs with registry logs | ✅ Complete | [Windows Event Logs & Registry Correlation](windows-event-log-and-registry-correlation) |

@@ -1,0 +1,6 @@
+id,item,record_type,availability,notes
+E01,Reported sample,Hash record,Not supplied,Identity not independently verified
+E02,Pre-incident disk image,Acquisition record,Screenshot only,FTK verification shown in evidence/02-ftk-acquisition.png
+E03,Ransom window,Photograph,Cropped derivative,evidence/03-ransom-window-crop.jpg
+E04,Volatile memory image,Hash record,Screenshots only,evidence/04-memory-hashes.png and evidence/05-powershell-hashes.png
+E05,VirusTotal result,External analysis screenshot,Screenshot,evidence/01-virustotal.png
